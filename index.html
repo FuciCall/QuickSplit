@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>QuickSplit - Chia tiền nhóm sinh viên</title>
+</head>
+<body>
+  <main id="app"><h1>QuickSplit MVP</h1></main>
+  <script type="module">
+    import { renderGroupSetup } from './src/fe/groupManager.js';
+    const root = document.getElementById('app');
+    renderGroupSetup(root, (group) => {
+      console.log('Đã tạo nhóm:', group);
+    });
+  </script>
+</body>
+</html>
